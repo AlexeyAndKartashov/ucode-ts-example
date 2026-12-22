@@ -1,0 +1,12 @@
+config global 'main'
+	option enabled '1'
+	option interval '10'
+	option timeout '1000'
+
+config host
+	option name 'Cloudflare'
+	option address '1.1.1.1'
+
+config host
+	option name 'Google DNS'
+	option address '8.8.8.8'

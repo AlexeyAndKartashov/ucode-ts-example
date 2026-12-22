@@ -1,0 +1,17 @@
+{
+  "netwatch": {
+    "description": "Grant access to netwatch ubus methods",
+    "read": {
+      "ubus": {
+        "netwatch": ["status"]
+      },
+      "uci": ["netwatch"]
+    },
+    "write": {
+      "ubus": {
+        "netwatch": ["check"]
+      },
+      "uci": ["netwatch"]
+    }
+  }
+}

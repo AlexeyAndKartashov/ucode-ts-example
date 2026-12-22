@@ -1,0 +1,41 @@
+{
+  "name": "ucode-ts-example",
+  "version": "1.0.0",
+  "private": true,
+  "sideEffects": false,
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c rolldown.config.ts",
+    "check": "run-p --continue-on-error check:types check:lint",
+    "check:lint": "eslint --flag unstable_native_nodejs_ts_config",
+    "check:types": "tsc --build",
+    "clean": "rolldown-clean-dir && tsc --clean --build"
+  },
+  "devDependencies": {
+    "@aak-core/eslint": "^1.0.0",
+    "@aak-core/prettier": "^1.0.0",
+    "@aak-core/tsconfig": "^1.0.0",
+    "@types-ubus/procd": "^1.0.0",
+    "@types-ubus/ubus": "^1.0.0",
+    "@types-ucode/rpcd": "^1.0.0",
+    "@types-ucode/ucode": "^1.0.0",
+    "@types-ucode/ucode-mod-fs": "^1.0.0",
+    "@types-ucode/ucode-mod-log": "^1.0.0",
+    "@types-ucode/ucode-mod-ubus": "^1.0.0",
+    "@types-ucode/ucode-mod-uci": "^1.0.0",
+    "@types-ucode/ucode-mod-uloop": "^1.0.0",
+    "@ucode-ts/eslint": "^1.0.0",
+    "@ucode-ts/rolldown": "^1.0.0",
+    "@ucode-ts/tsconfig": "^1.0.0",
+    "address.ucode": "^1.0.0",
+    "eslint": "^10.15.0",
+    "jiti": "^2.7.0",
+    "loudash.ucode": "^1.0.0",
+    "npm-run-all2": "^9.1.0",
+    "openwrt.ucode": "^1.0.0",
+    "rolldown": "^1.2.7",
+    "typescript": "^5.9.3",
+    "ucode-mod": "^1.0.0",
+    "zoud.ucode": "^1.0.0"
+  }
+}
