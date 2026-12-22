@@ -21,7 +21,7 @@ define Package/$(PKG_NAME)/description
   Example OpenWrt package written in TypeScript and transpiled to ucode via ucode.ts.
 endef
 
-# Сохраняем пользовательский конфиг при обновлении пакета (sysupgrade / opkg upgrade)
+# save config file during upgrade (sysupgrade / opkg upgrade)
 define Package/$(PKG_NAME)/conffiles
 /etc/config/ucode-ts-example-config
 endef
